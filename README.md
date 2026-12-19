@@ -2,20 +2,26 @@
 
 Браузер для **Windows 10 та 11 x64** з інтерфейсом українською та англійською. Оболонка написана на Rust, сторінки відкриваються в Microsoft Edge WebView2. Тут публікуються інсталятори й підписаний маніфест оновлень.
 
-## [Завантажити Shinryx для Windows](https://github.com/AyatomiK/Shinryx-Releases/releases)
+## [Shinryx 0.8.0 для Windows](https://github.com/AyatomiK/Shinryx-Releases/releases/tag/v0.8.0)
 
-Відкрийте останній випуск і в розділі **Assets** виберіть один інсталятор.
+Виберіть один інсталятор. Переглянути [останній випуск](https://github.com/AyatomiK/Shinryx-Releases/releases/latest) або [контрольні суми 0.8.0](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.8.0/SHA256SUMS).
 
 | Версія | Файл | Голос Рейни | Голосові команди українською |
 | --- | --- | --- | --- |
-| Full | `…-Windows-x64-Setup.exe` | Так | Так, локальне розпізнавання |
-| Lite | `…-Windows-x64-Lite-Setup.exe` | Так | Ні |
+| Full | **[Завантажити EXE · 115,3 МіБ](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.8.0/Shinryx-0.8.0-Windows-x64-Setup.exe)** | Так | Так, локальне розпізнавання |
+| Lite | **[Завантажити EXE · 28,1 МіБ](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.8.0/Shinryx-0.8.0-Windows-x64-Lite-Setup.exe)** | Так | Ні |
 
 1. Закрийте попередню версію. Звірте ім’я файлу та SHA-256 у випуску. Для обчислення хешу в PowerShell використайте `Get-FileHash .\Shinryx-*-Setup.exe`.
 2. Запустіть EXE та ознайомтеся з ліцензією. Якщо на комп’ютері немає WebView2, знадобиться інтернет для його встановлення.
 3. Відкрийте налаштування через **Ctrl + ,**. Тут можна змінити мову, тему, привітання та режим оновлень.
 
 > Це експериментальний випуск. EXE не має підпису Windows Authenticode. Маніфест `latest.json` підписано Ed25519 для перевірки оновлень усередині Shinryx. Перед використанням для важливих даних перевірте роботу на своїй системі.
+
+## Сім світів Eclipse Studio
+
+На початковій сторінці відкрийте **✧ → Eclipse Studio → Живі шпалери**. Стрілки гортають теми. Виберіть статичний фон або один із трьох рівнів анімації. Коли ви переходите на сайт або запускаєте ігровий режим, ефекти зупиняються.
+
+![Сім тем Shinryx та панель Eclipse Studio. Знімки інтерфейсу під час тестування в Chromium](themes.jpg)
 
 ## Що всередині
 
