@@ -34,7 +34,7 @@ function guest(){
  '<p>'+tr('Хмарний вхід ще налаштовується. Приміряйте профіль на цьому пристрої без реєстрації.','Cloud sign-in is being configured. Try a profile on this device without registering.')+'</p>')+
  (email?'<form id="signup"><input type="email" aria-label="Email" id="email" maxlength="254" required placeholder="name@example.com"><button class="hot">'+tr('Отримати код','Get code')+'</button></form>':'')+
  ['google','discord'].filter(p=>enabled.includes(p)).map(p=>'<button class="soft" id="'+p+'">'+(p==='google'?'Google':'Discord')+'</button>').join('')+
- '<button class="'+(enabled.length?'soft':'hot')+'" id="preview">'+tr('Переглянути профіль','Preview profile')+'</button><small>'+tr('Випуск 0.8.0 працює без хмарної синхронізації.','Release 0.8.0 runs without cloud sync.')+'</small></div>');
+ '<button class="'+(enabled.length?'soft':'hot')+'" id="preview">'+tr('Переглянути профіль','Preview profile')+'</button><small>'+tr('Для синхронізації потрібна версія 0.10.0 або новіша.','Sync requires version 0.10.0 or later.')+'</small></div>');
  if(email)bind('signup',async()=>{await rpc('begin',{provider:'email',email:el('email').value.trim()});challenge(false)});
  for(const provider of ['google','discord'])if(el(provider))bind(provider,()=>rpc('begin',{provider}));
  bind('preview',()=>{
