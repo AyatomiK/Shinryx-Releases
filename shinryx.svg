@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+<defs>
+ <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+  <stop stop-color="#dfbaff"/><stop offset=".62" stop-color="#ba8bff"/><stop offset="1" stop-color="#8852cc"/>
+ </linearGradient>
+ <g id="wing">
+  <path fill="url(#red)" d="M4 4 22 26 44 35 49 54 18 36Z"/>
+  <path fill="#bd95fa" d="m9 39 29 14 7 12-19-8 9 13-15-9Z"/>
+  <path fill="#a96cea" d="m30 62 16 8 4 24Z"/>
+  <path fill="#ffdede" d="m23 42 21 11 3 8Z"/>
+ </g>
+</defs>
+<use href="#wing" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#wing"/>
+<use transform="translate(100 0) scale(-1 1)" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#wing"/>
+<path fill="#dbbcff" d="M50 8 57 28 50 42 43 28Z"/>
+</svg>

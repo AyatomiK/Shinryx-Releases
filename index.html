@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';img-src 'self' data:;connect-src 'self' https://*.supabase.co;style-src 'self' 'unsafe-inline';script-src 'self';base-uri 'none';form-action 'none';object-src 'none';frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#100d1b">
+<meta name="description" content="Shinryx для Windows. Сім живих тем, Рейна та блокування реклами Veil. Завантаження з офіційного GitHub Releases.">
+<title>Shinryx — Raven Eclipse</title>
+<link rel="icon" href="shinryx.svg">
+<link rel="preload" as="image" href="art/2.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="scenes.js"></script><script defer src="guild-rules.js"></script><script defer src="site.js"></script><script defer src="account.js"></script>
+</head>
+<body>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></symbol>
+<symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4.5 10 3.2V11H1zm10.4-1.6L23 1v10H11.4zM1 12.5h9v7.9L1 19.1zm10.4 0H23V23l-11.6-2.2z"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 14a9.2 9.2 0 0 1-10-11A9.3 9.3 0 1 0 21 14Z"/><path d="m17 2 1.3 3.7L22 7l-3.7 1.3L17 12l-1.3-3.7L12 7l3.7-1.3Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m6 4 13 8-13 8z"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+</svg>
+<main>
+<section id="browser">
+<div id="art"><div id="painting"></div></div>
+<header><div class="wrap line">
+<a class="brand" href="#browser"><img src="shinryx.svg" alt="">Shinryx</a>
+<nav><a class="on" href="#browser" data-en="Browser">Браузер</a><a href="#themes" data-en="Themes">Теми</a><a href="#updates" data-en="Updates">Оновлення</a></nav>
+<div class="line actions"><button id="language" title="English">UA <span>/</span> <em>EN</em></button><button id="profile"><svg><use href="#user"/></svg><span data-en="My account">Мій профіль</span></button></div>
+</div></header>
+<div class="wrap hero">
+<div class="kicker"><i></i><span id="edition">Raven Eclipse</span></div>
+<h1>Shinryx</h1>
+<p data-en="A browser with live anime themes, built-in ad blocking and Reina, your voice assistant.">Браузер із живими аніме-темами, захистом від реклами та голосовою помічницею Рейною.</p>
+<div class="downloads">
+<a class="hot" href="https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.8.0/Shinryx-0.8.0-Windows-x64-Setup.exe"><svg><use href="#windows"/></svg><span data-en="Download for Windows">Завантажити для Windows</span></a>
+<a class="lite" href="https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.8.0/Shinryx-0.8.0-Windows-x64-Lite-Setup.exe"><svg><use href="#download"/></svg>Lite</a>
+</div>
+<div class="meta">Windows 10 / 11 <b>×64</b><i></i>v0.8.0<i></i><a href="#updates" data-en="Compare editions">Порівняти версії</a></div>
+</div>
+<div class="wrap" id="themes">
+<div class="line rail"><h2><svg><use href="#moon"/></svg><span data-en="Live themes">Живі теми</span></h2><div class="rule"></div>
+<div class="line controls"><button id="motion"><svg><use href="#pause"/></svg></button><span><b id="count">01</b> / 07</span><button id="prev"><svg><use href="#arrow"/></svg></button><button id="next"><svg><use href="#arrow"/></svg></button></div></div>
+<div id="worlds"></div>
+</div>
+</section>
+<section id="updates" class="wrap">
+<div class="kicker"><i></i>GitHub Releases</div>
+<div class="line"><h2 data-en="Browser updates">Оновлення браузера</h2><a class="external" href="https://github.com/AyatomiK/Shinryx-Releases/releases/latest"><span data-en="Latest release">Останній випуск</span><svg><use href="#out"/></svg></a></div>
+<div class="details">
+<article><h3>Shinryx 0.8.0</h3><p data-en="Seven animated themes in Eclipse Studio. Set a custom video or GIF, adjust transparency and pin up to 21 sites. F8 pauses animations for games.">Сім анімованих тем в Eclipse Studio. Встановіть власне відео чи GIF, змініть прозорість і закріпіть до 21 сайту. Клавіша F8 призупиняє анімації на час гри.</p>
+<a href="https://github.com/AyatomiK/Shinryx-Releases/releases/tag/v0.8.0" data-en="Release notes ↗">Нотатки до випуску ↗</a></article>
+<article><h3 data-en="Which edition should I pick?">Яку версію вибрати?</h3><p data-en="Full (115.3 MiB) includes offline Ukrainian speech recognition. Lite (28.1 MiB) keeps Reina’s voice and all seven themes, without voice commands.">Full (115,3 МіБ) розпізнає українські голосові команди без інтернету. У Lite (28,1 МіБ) збережено голос Рейни й усі сім тем, голосові команди недоступні.</p>
+<a href="#browser" data-en="Go to downloads ↑">До завантажень ↑</a></article>
+<article><h3 data-en="Before installing">Перед встановленням</h3><p data-en="Experimental build for Windows x64 with WebView2. The EXE has no Authenticode signature. Check its SHA-256. The updater verifies a signed manifest.">Тестова збірка для Windows x64 з WebView2. EXE без підпису Authenticode. Звірте SHA-256 файлу. Вбудований оновлювач перевіряє підпис маніфесту.</p>
+<a href="https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.8.0/SHA256SUMS" data-en="Checksums ↗">Контрольні суми ↗</a></article>
+</div>
+</section>
+</main>
+<footer class="wrap line"><a class="brand" href="#browser"><img src="shinryx.svg" alt="">Shinryx</a><a href="https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.8.0/LICENSE.txt" data-en="License">Ліцензія</a><a href="https://github.com/AyatomiK/Shinryx-Releases">GitHub ↗</a></footer>
+<dialog id="panel" aria-labelledby="head"><div class="dialogArt"><button id="exit" aria-label="Закрити"><svg><use href="#close"/></svg></button><h2 id="head">Eclipse Guild</h2></div><div id="content"></div><p id="notice" role="status"></p></dialog>
+</body>
+</html>
