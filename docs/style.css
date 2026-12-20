@@ -139,3 +139,16 @@ footer .brand{font-size:0}
 }
 @media(max-width:370px){.controls span,.rule{display:none}.downloads a{padding:0 8px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+.new,.version{color:var(--a)}
+.preview{display:grid;grid-template-columns:1.15fr 1fr;gap:5vw;align-items:center;padding-block:68px;border-top:1px solid var(--edge)}
+.preview h2{margin:20px 0 12px;font-size:clamp(32px,3.8vw,62px);font-weight:500}
+.preview p{line-height:1.6;color:#d4cde0;margin-bottom:12px}
+.preview p+p{font-size:14px;color:#aea5bd}
+.preview figure{margin:0;text-align:center}
+.preview img{max-width:100%;height:auto;border-radius:9px;box-shadow:0 0 100px #9a50fc36}
+.preview figcaption{font-size:12px;margin:14px 0;color:#c5b7d8}
+.buttons{display:flex;gap:13px;margin:25px 0 18px}
+.buttons a{height:48px;padding:0 20px}
+.version{font-size:14px}
+@media(max-width:900px){.preview{grid-template-columns:1fr}.preview figure{margin-top:20px}}
+@media(max-width:630px){.meta{gap:7px;flex-wrap:wrap}.meta b{margin-left:-4px}.buttons a{font-size:14px}}

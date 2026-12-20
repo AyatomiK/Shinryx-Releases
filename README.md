@@ -2,6 +2,14 @@
 
 Браузер для **Windows 10 та 11 x64** з інтерфейсом українською та англійською. Оболонка написана на Rust, сторінки відкриваються в Microsoft Edge WebView2. Тут публікуються інсталятори й підписаний маніфест оновлень.
 
+[Сайт Shinryx та сім живих тем](https://ayatomik.github.io/Shinryx-Releases/) · [Мініплеєр Pulse](https://ayatomik.github.io/Shinryx-Releases/#pulse)
+
+## [Shinryx Pulse 0.10.0 · тестова версія](https://github.com/AyatomiK/Shinryx-Releases/releases/tag/v0.10.0)
+
+[Pulse Full · 120,7 МіБ](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.0/Shinryx-0.10.0-Windows-x64-Setup.exe) · [Pulse Lite · 33,5 МіБ](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.0/Shinryx-0.10.0-Windows-x64-Lite-Setup.exe) · [SHA-256](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.0/SHA256SUMS)
+
+**Alt + Shift + P** відкриває плеєр, **F8** у Shinryx вмикає або вимикає ігровий режим. Pulse підтримує YouTube Music, керування сумісними вкладками та локальні файли. Невідомі ігри можна додати за ім’ям EXE чи доменом. Рекомендуємо віконний режим без рамок. Події Windows перевірено на тестовому стенді, живої перевірки в грі ще не було. Хмарний вхід потребує окремого налаштування. Інсталятори не мають підпису Authenticode.
+
 ## [Shinryx 0.8.0 для Windows](https://github.com/AyatomiK/Shinryx-Releases/releases/tag/v0.8.0)
 
 Виберіть один інсталятор. Переглянути [останній випуск](https://github.com/AyatomiK/Shinryx-Releases/releases/latest) або [контрольні суми 0.8.0](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.8.0/SHA256SUMS).
