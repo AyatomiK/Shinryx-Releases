@@ -4,9 +4,11 @@
 
 [Сайт Shinryx та сім живих тем](https://ayatomik.github.io/Shinryx-Releases/) · [Мініплеєр Pulse](https://ayatomik.github.io/Shinryx-Releases/#pulse)
 
-## [Shinryx Pulse 0.10.0 · тестова версія](https://github.com/AyatomiK/Shinryx-Releases/releases/tag/v0.10.0)
+## [Shinryx Pulse 0.10.1 · тестова версія](https://github.com/AyatomiK/Shinryx-Releases/releases/tag/v0.10.1)
 
-[Pulse Full · 120,7 МіБ](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.0/Shinryx-0.10.0-Windows-x64-Setup.exe) · [Pulse Lite · 33,5 МіБ](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.0/Shinryx-0.10.0-Windows-x64-Lite-Setup.exe) · [SHA-256](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.0/SHA256SUMS)
+[Pulse Full · 120,7 МіБ](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.1/Shinryx-0.10.1-Windows-x64-Setup.exe) · [Pulse Lite · 33,5 МіБ](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.1/Shinryx-0.10.1-Windows-x64-Lite-Setup.exe) · [SHA-256](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.1/SHA256SUMS)
+
+**Ctrl + Shift + L** або значок ключа в адресному рядку відкриває менеджер паролів. WebView2 пропонує зберігати та оновлювати паролі на сумісних сайтах. Для ручних записів Raven Vault виберіть «Заповнити» на відповідному HTTPS-сайті. Ці записи зберігаються окремо від підказок WebView2.
 
 **Alt + Shift + P** відкриває плеєр, **F8** у Shinryx вмикає або вимикає ігровий режим. Pulse підтримує YouTube Music, керування сумісними вкладками та локальні файли. Невідомі ігри можна додати за ім’ям EXE чи доменом. Рекомендуємо віконний режим без рамок. Події Windows перевірено на тестовому стенді, живої перевірки в грі ще не було. Хмарний вхід потребує окремого налаштування. Інсталятори не мають підпису Authenticode.
 
