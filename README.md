@@ -4,9 +4,11 @@
 
 [Сайт Shinryx та сім живих тем](https://ayatomik.github.io/Shinryx-Releases/) · [Мініплеєр Pulse](https://ayatomik.github.io/Shinryx-Releases/#pulse)
 
-## [Shinryx Pulse 0.10.1 · тестова версія](https://github.com/AyatomiK/Shinryx-Releases/releases/tag/v0.10.1)
+## [Shinryx Pulse 0.10.2 · тестова версія](https://github.com/AyatomiK/Shinryx-Releases/releases/tag/v0.10.2)
 
-[Pulse Full · 120,7 МіБ](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.1/Shinryx-0.10.1-Windows-x64-Setup.exe) · [Pulse Lite · 33,5 МіБ](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.1/Shinryx-0.10.1-Windows-x64-Lite-Setup.exe) · [SHA-256](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.1/SHA256SUMS)
+[Pulse Full · 120,7 МіБ](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.2/Shinryx-0.10.2-Windows-x64-Setup.exe) · [Pulse Lite · 33,5 МіБ](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.2/Shinryx-0.10.2-Windows-x64-Lite-Setup.exe) · [SHA-256](https://github.com/AyatomiK/Shinryx-Releases/releases/download/v0.10.2/SHA256SUMS)
+
+**Відновлення вкладок.** Shinryx запам’ятовує порядок та активну вкладку в кожному просторі. Під час запуску завантажується лише вибрана сторінка. Щоб очистити локальний список і починати з порожньої вкладки, вимкніть «Налаштування» → «Відновлювати вкладки під час запуску». Для пошуку сторінок, втрачених до версії 0.10.2, відкрийте історію через Ctrl + H.
 
 **Ctrl + Shift + L** або значок ключа в адресному рядку відкриває менеджер паролів. WebView2 пропонує зберігати та оновлювати паролі на сумісних сайтах. Для ручних записів Raven Vault виберіть «Заповнити» на відповідному HTTPS-сайті. Ці записи зберігаються окремо від підказок WebView2.
 
